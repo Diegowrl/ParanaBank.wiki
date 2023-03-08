@@ -6,7 +6,7 @@ Em anexo um txt com criação da tabela do BD
 
 - Database : ParanaBankDb
 - LocalDB : (localdb)\Local
-Para criação do servidor local no cmd digite o comando : sqllocaldb create "Local"
+- Para criação do servidor local no cmd digite o comando : sqllocaldb create "Local"
 ![image](https://user-images.githubusercontent.com/31078690/223820294-a3dd7d84-2dea-4c05-ab9c-1af53c9a515d.png)
 
 
