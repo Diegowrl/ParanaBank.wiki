@@ -17,7 +17,7 @@ Os testes foram feitos com Xunit, e para verificação da cobertura de codigo us
 
 ![image](https://user-images.githubusercontent.com/31078690/223819785-46465126-71ee-487c-8ed7-6b7612a14ce5.png)
 
-Faltaram algumas melhorias no projeto que eu gostaria de discutir na entrevista tecnica, não e nada empeditivo mas e bastante usado no ramo bancario sendo assim podemos ter um bom assunto na entrevista.
+Faltaram algumas melhorias no projeto e no banco de dados que eu gostaria de discutir na entrevista tecnica, não e nada empeditivo mas e bastante usado no ramo bancario sendo assim podemos ter um bom assunto na entrevista.
 
 Abaixo print do swagger:
 ![image](https://user-images.githubusercontent.com/31078690/223821596-10f4c8b7-9d11-42f0-9189-5b9eaea11f22.png)
