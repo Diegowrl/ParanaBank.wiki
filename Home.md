@@ -25,6 +25,14 @@ Faltaram algumas melhorias no projeto e no banco de dados que eu gostaria de dis
 Abaixo print do swagger:
 ![image](https://user-images.githubusercontent.com/31078690/223821596-10f4c8b7-9d11-42f0-9189-5b9eaea11f22.png)
 
+Rotas:
+- Post - e necessario informar o Nome e Email, sendo verificado na command especifica se o mesmo ja existe.
+- Get - e realizada a busca de todos os registros do DB
+- Get/Email - e realizada a busca do usuario pelo email
+- Update - e realizada a alteração do nome ou email, sendo verificado na command especifica se o mesmo existe.
+- Delete - e realizada a deleção do registro, sendo verificado na command especifica se o mesmo existe.
+
+
 
 
 
