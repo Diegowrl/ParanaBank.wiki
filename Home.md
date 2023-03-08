@@ -1,0 +1,17 @@
+Boa tarde Projeto CRUD Parana Banco
+
+## DB
+Em anexo um txt com criação da tabela do BD
+[Create_Table_Client.txt](https://github.com/Diegowrl/ParanaBank/files/10924225/Create_Table_Client.txt)
+
+- Database : ParanaBankDb
+- LocalDB : (localdb)\Local
+Para criação do servidor local no cmd digite o comando : sqllocaldb create "Local"
+
+## Projeto
+O projeto e relativamente simples, mas como e um teste eu tomei a liberdade de usar um design Pattern e fazer uma construção um pouco mais robusta mostrando um pouco mais do meus conhecimentos na linguagem.
+Os testes foram feitos com Xunit, e para verificação da cobertura de codigo usei a extenção do VS Fine code coverage, confira abaixo.
+
+![image](https://user-images.githubusercontent.com/31078690/223819785-46465126-71ee-487c-8ed7-6b7612a14ce5.png)
+
+
