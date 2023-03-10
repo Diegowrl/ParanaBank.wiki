@@ -5,7 +5,6 @@ Foi tudo feito em uma feature depois mergeado na main aonde deveria ser develop,
 
 ## DB
 Em anexo um txt com criação da tabela do BD
-[Create_Table_Client.txt](https://github.com/Diegowrl/ParanaBank/files/10924225/Create_Table_Client.txt)
 
 - Database : ParanaBankDb
 - LocalDB : (localdb)\Local
